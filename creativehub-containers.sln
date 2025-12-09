@@ -7,7 +7,7 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "", ".csproj", "{8AA3FC01-3D
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{E82004A5-0190-4707-B7D6-ACAFC935D5F6}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "vscode-remote-try-dotnet", "src\project-vscode-dotnet\vscode-remote-try-dotnet.csproj", "{E84ACEAA-D0E0-48D2-86D0-FD5898EDD5F5}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "creativehub", "src\project-vscode-dotnet\vscode-remote-try-dotnet.csproj", "{E84ACEAA-D0E0-48D2-86D0-FD5898EDD5F5}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{5CA44C0B-23BA-45C0-B881-E93A28E90874}"
 EndProject
