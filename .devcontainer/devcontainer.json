@@ -113,7 +113,8 @@
 				"docsmsft.docs-visual-areas",
 				"ms-toolsai.datawrangler",
 				"microsoft-IsvExpTools.powerplatform-vscode",
-				"ms-vscode.vscode-node-azure-pack"
+				"ms-vscode.vscode-node-azure-pack",
+				"ms-toolsai.jupyter"
 			]
 		}
 	},

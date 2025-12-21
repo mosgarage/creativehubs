@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<linker>
+  <assembly fullname="app">
+    <resource name="FSharpSignatureData.app" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedData.app" action="remove"></resource>
+    <resource name="FSharpSignatureDataB.app" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedDataB.app" action="remove"></resource>
+    <resource name="FSharpOptimizationData.app" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedData.app" action="remove"></resource>
+    <resource name="FSharpOptimizationDataB.app" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedDataB.app" action="remove"></resource>
+    <resource name="FSharpOptimizationInfo.app" action="remove"></resource>
+    <resource name="FSharpSignatureInfo.app" action="remove"></resource>
+  </assembly>
+</linker>
